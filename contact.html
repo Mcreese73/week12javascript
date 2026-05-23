@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>A Little Inspiration</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+        <link href="css/my-styles.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Arapey:ital@0;1&family=Molengo&display=swap">
+    </head>
+
+    
+        <div id="contact">
+        
+               
+                <header>  <!--w3-container adds 16 pixels of padding 
+                            around each element; w3-green makes the background green -->
+                    
+                
+                            <div class="container"> 
+                            <nav class="navbar">
+                            <h1 class="nav-branding w3-padding w3-left"><b>Melissa Creese</b></h1>
+                            <ul class="nav-menu w3-padding">
+                                <li class="nav-item">
+                                <a href="index.html" class="nav-link">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                <a href="gallery.html" class="nav-link">Gallery</a>
+                                </li>
+                                <li class="nav-item">
+                                <a href="about.html" class="nav-link">About</a>
+                                </li>
+                                <li class="nav-item">
+                                <a href="resume.html" class="nav-link">Resume</a>
+                                </li>
+                                <li class="nav-item">
+                                <a href="contact.html" class="nav-link">Contact</a>
+                                </li>                       
+                            </ul>
+                            <div class="hamburger">
+                                <span class="bar"></span>
+                                <span class="bar"></span>
+                                <span class="bar"></span>
+                            </div>
+</nav>
+   </div>
+    </header>
+           
+    <br>
+         <body>
+
+    <div id="fcf-form" class="w3-padding">
+    <h2 class="fcf-h3"><b>Contact</b></h2>
+
+        <br>
+
+    <form id="fcf-form-id" class="fcf-form-class w3-container w3-padding" action="https://api.web3forms.com/submit" method="post">
+        
+        <!--hidden stuff-->
+         <input type="hidden" name="access_key" value="bcea094f-4ee4-48c9-9f6c-9b18305d790d">
+
+         <!--user form inputs-->
+        <div class="fcf-form-group">
+            <label for="name" class="fcf-label w3-container"><h4>First Name</h4></label>
+            <div class="fcf-input-group w3-container">
+                <input type="text" id="Name" name="name" class="fcf-form-control" required>
+            </div>
+        </div>
+
+
+        <div class="fcf-form-group">
+            <label for="Email" class="fcf-label w3-container"><h4>Email Address</h4></label>
+            <div class="fcf-input-group w3-container">
+                <input type="email" id="Email" name="email" class="fcf-form-control" required>
+            </div>
+        </div>
+
+
+        <div class="fcf-form-group">
+            <label for="Message" class="fcf-label w3-container"><h4>Message</h4></label>
+            <div class="fcf-input-group w3-container">
+                <textarea id="Message" name="message" class="fcf-form-control" rows="6" maxlength="3000" required></textarea>
+            </div>
+        </div>
+
+
+        <div class="fcf-form-group">
+            <button type="submit" id="fcf-button" class="fcf-btn fcf-btn-primary fcf-btn-lg fcf-btn-block">Send Message</button>
+        </div>
+
+
+        <div class="fcf-credit" id="fcf-credit">
+        Simple HTML email form provided by <a href="https://www.majesticform.com" target="_blank">MajesticForm</a>
+        </div>
+
+
+    </form>
+    </div>
+
+
+</div>
+
+            <footer class="w3-container w3-center w3-margin-top">
+                <h5>&copy; Copyright 2026</h5>
+            </footer>
+
+            <script src="js/menuicon.js"></script>
+
+        </div>
+        </div>
+	</body>
+</html>
